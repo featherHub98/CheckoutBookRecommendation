@@ -1,0 +1,3 @@
+const adminUsername = 'admin2';
+    const adminEmail = 'admin@library.com';
+    const adminPassword = 'admin123'; 

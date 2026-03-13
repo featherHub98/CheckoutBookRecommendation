@@ -1,0 +1,82 @@
+.pageWrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf4 100%);
+}
+
+/* Hero */
+.heroBar {
+  background: linear-gradient(135deg, #021678 0%, #667eea 100%);
+  padding: 3rem 0 2.5rem;
+  color: #fff;
+}
+
+.heroTitle {
+  font-weight: 800;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.heroSubtitle {
+  opacity: 0.85;
+  font-size: 1.05rem;
+}
+
+/* Form */
+.formContainer {
+  padding: 2rem 0 4rem;
+}
+
+.formCard {
+  background: #fff !important;
+  border-radius: 20px !important;
+  padding: 2.5rem !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06) !important;
+}
+
+.ratingSection {
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-bottom: 1rem;
+}
+
+.submitButton {
+  padding: 0.8rem !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  font-size: 1rem !important;
+  text-transform: none !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+.submitButton:hover {
+  background: linear-gradient(135deg, #5a6fd6 0%, #6a4292 100%) !important;
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.35) !important;
+}
+
+.submitButton:disabled {
+  background: #ccc !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 1.6rem;
+  }
+
+  .formCard {
+    padding: 1.5rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroBar {
+    padding: 2rem 0 1.5rem;
+  }
+
+  .formCard {
+    padding: 1.25rem !important;
+    border-radius: 12px !important;
+  }
+}
